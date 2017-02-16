@@ -1,1 +1,1 @@
-This is a Wiki for Exercises from Stepanov and Rose's [_From Mathematics to Generic Programming_](https://www.amazon.com/Mathematics-Generic-Programming-Alexander-Stepanov/dp/0321942043).
+This is a Wiki for solutions to exercises from Stepanov and Rose's [_From Mathematics to Generic Programming_](https://www.amazon.com/Mathematics-Generic-Programming-Alexander-Stepanov/dp/0321942043).
