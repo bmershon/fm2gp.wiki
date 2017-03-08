@@ -6,7 +6,7 @@ See sidebar pages for solutions to exercises found in the text. Problem statemen
 
 ## Visualizations
 
-The following links provide JavaScript visualizations of fun concepts and algorithms presented in the text.
+The following are links to JavaScript visualizations of fun concepts and algorithms presented in the text.
 
 ### Chapter 4
 * [Euclid's Greatest Common Measure algorithm](https://bl.ocks.org/bmershon/496aa57731fdc6b83b0d7ea8d75cda62)
