@@ -6,10 +6,11 @@ See sidebar pages for solutions to exercises found in the text. Problem statemen
 
 ## Visualizations
 
-The following are links to JavaScript visualizations of fun concepts and algorithms presented in the text.
+The following are links to JavaScript visualizations of fun concepts and algorithms presented in the text. Code is provided for all snippets, and it is often the snippet itself which is reveals how a concept might be both implemented and programmatically illustrated.
 
 ### Chapter 3
 
+* [Sieve of Eratosthenes](https://bl.ocks.org/bmershon/8bed98a4633d86403e1ca56165cda6da)
 * [Prime-counting function](https://bl.ocks.org/bmershon/e15a65d5599870a860de734f2ef09cde)
 
 ### Chapter 4
