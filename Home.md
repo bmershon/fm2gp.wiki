@@ -8,5 +8,9 @@ See sidebar pages for solutions to exercises found in the text. Problem statemen
 
 The following are links to JavaScript visualizations of fun concepts and algorithms presented in the text.
 
+### Chapter 3
+
+* [Prime-counting function](https://bl.ocks.org/bmershon/e15a65d5599870a860de734f2ef09cde)
+
 ### Chapter 4
 * [Euclid's Greatest Common Measure algorithm](https://bl.ocks.org/bmershon/496aa57731fdc6b83b0d7ea8d75cda62)
