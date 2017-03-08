@@ -1,4 +1,6 @@
-This wiki is a collection of solutions to exercises to the wonderful book [_From Mathematics to Generic Programming_](https://www.amazon.com/Mathematics-Generic-Programming-Alexander-Stepanov/dp/0321942043) by Stepanov and Rose.
+This wiki is a collection of solutions to exercises to the wonderful book:
+
+[_From Mathematics to Generic Programming_](https://www.amazon.com/Mathematics-Generic-Programming-Alexander-Stepanov/dp/0321942043) by Stepanov and Rose.
 
 See sidebar pages for solutions to exercises found in the text. Problem statements can be found in the text.
 
