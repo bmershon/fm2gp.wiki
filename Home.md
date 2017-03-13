@@ -4,9 +4,9 @@ This wiki is a collection of solutions to exercises to the wonderful book:
 
 See sidebar pages for solutions to exercises found in the text. Problem statements can be found in the text.
 
-## Visualizations
+## Visualizations and Code
 
-The following are links to JavaScript visualizations of fun concepts and algorithms presented in the text. Code is provided for all snippets, and it is often the snippet itself which is reveals how a concept might be both implemented and programmatically illustrated.
+The following are links to JavaScript visualizations of fun concepts and algorithms presented in the text. Code is provided for all snippets. It is often the snippet itself which reveals how a concept might be both implemented and programmatically illustrated.
 
 ### Chapter 3
 
@@ -15,3 +15,7 @@ The following are links to JavaScript visualizations of fun concepts and algorit
 
 ### Chapter 4
 * [Euclid's Greatest Common Measure algorithm](https://bl.ocks.org/bmershon/496aa57731fdc6b83b0d7ea8d75cda62)
+
+### Chapter 6
+
+* [Multiplicative Group Modulo 11](https://bl.ocks.org/bmershon/7938f064dc2202364cdd52acbd24805d)
