@@ -6,7 +6,7 @@ See sidebar pages for solutions to exercises found in the text. Problem statemen
 
 ## Visualizations and Code
 
-The following are links to JavaScript visualizations of fun concepts and algorithms presented in the text. Code is provided for all snippets. It is often the snippet itself which reveals how a concept might be both implemented and programmatically illustrated.
+The following are links to JavaScript visualizations of fun concepts and algorithms presented in the text. Code is provided for all snippets.
 
 ### Chapter 3
 
