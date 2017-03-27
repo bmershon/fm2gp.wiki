@@ -1,3 +1,5 @@
+TODO: This Wiki will be replaced by the README.md found in the repository. It's links will be to online-readable PDFs of solutions written in LaTeX, rendered by GitHub.
+
 This wiki is a collection of solutions to exercises to the wonderful book:
 
 [_From Mathematics to Generic Programming_](https://www.amazon.com/Mathematics-Generic-Programming-Alexander-Stepanov/dp/0321942043) by Stepanov and Rose (first edition).
