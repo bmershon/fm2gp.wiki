@@ -1,4 +1,4 @@
-TODO: This Wiki will be replaced by the README.md found in the repository. It's links will be to online-readable PDFs of solutions written in LaTeX, rendered by GitHub.
+_TODO: This Wiki will be replaced by the README.md found in the repository. It's links will be to online-readable PDFs of solutions written in LaTeX, rendered by GitHub._
 
 This wiki is a collection of solutions to exercises to the wonderful book:
 
